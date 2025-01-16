@@ -1,1 +1,16 @@
-Welcome to the mly wiki!
+Welcome to the [mly wiki](/viant/mly/wiki)!
+
+# Active Development Branches
+
+## TensorFlow 2.17.0
+
+- [`main`](https://github.com/viant/mly) and symbolically `v1.0.x` - contains latest. Updates `libtensorflow` requirement to `2.17.0`.
+
+## Tensorflow 2.4.x
+
+- [`v0.14.x`](https://github.com/viant/mly/tree/v0.14.x) - Adds TLS details to configuration to `v0.13.x`.
+- [`v0.13.x`](https://github.com/viant/mly/tree/v0.13.x) - Adds server-side timeout based batching to `v0.12.x`.
+
+## Deprecated branches
+
+- [`v0.12.x`](https://github.com/viant/mly/tree/v0.13.x) - Adds `EnableCPUProf` and `AllowedSubnet` to configuration to `v0.11.x`.
