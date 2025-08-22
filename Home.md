@@ -2,14 +2,14 @@ Welcome to the [mly wiki](/viant/mly/wiki)!
 
 # Active Development Branches
 
-## TensorFlow 2.17.0
-
-- [`main`](https://github.com/viant/mly) and symbolically `v1.0.x` - contains latest. Updates `libtensorflow` requirement to `2.17.0`.
-
 ## Tensorflow 2.4.2
 
 - [`dev`](https://github.com/viant/mly/tree/dev) - Active development branch.
 - [`v0.19.x`](https://github.com/viant/mly/tree/v0.19.x) - Non-`string` Auxiliary types work as intended.
+
+## TensorFlow 2.17.0
+
+- [`main`](https://github.com/viant/mly) and symbolically `v1.0.x` - contains latest. Updates `libtensorflow` requirement to `2.17.0`.
 
 # Deprecated branches (or archived as tags)
 
